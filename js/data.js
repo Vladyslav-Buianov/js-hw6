@@ -23,12 +23,12 @@ for (let i = 0; i <= 60 ; i+=1) {
     console.log(i);
 }
 
-let a = 1;
-while (a <= 20) {
-    if (a % 3 === 0) {
-        a +=1;
+i = 1;
+while (i <= 20) {
+    if (i % 3 === 0) {
+        i +=1;
         continue;
     }
-    console.log(a);
-    a += 1;
+    console.log(i);
+    i += 1;
 }
